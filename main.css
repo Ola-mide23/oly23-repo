@@ -5,6 +5,11 @@
 }
 body{
     height: 100vh;
+
+    @media (max-width: 1000px) {
+     overflow-x: hidden;
+}
+
 }
 .header{
     background-image: url(image/71f29df5-9d8c-4a50-83cb-ad9c45cdc665.jpeg);
@@ -13,6 +18,7 @@ body{
     width: auto; height: auto;
 
 }
+
 #close{display: none; cursor: pointer;}
 .overlay{
      height: 90vh;
@@ -31,7 +37,7 @@ body{
         gap: 10px;
         justify-content: center;
     }
-    .header-links ul{
+    .header-lin ul{
         display: flex;
         gap: 30px;
 
@@ -41,9 +47,14 @@ body{
 .navigation-bar{
     list-style: none;
     color: white;
+   
 }
-.nav-item{
+
+.nav-item a{
     color:white !important;
+    @media (max-width: 700px) {
+        display: block;
+    }
 }
 .login{
     display: flex;
@@ -59,6 +70,10 @@ body{
         justify-content: center;
         gap: 8px;
         cursor: pointer;
+        @media (max-width > 1000px) {
+            display: none;
+}
+
 
     }
     .Sign{
