@@ -5,6 +5,7 @@
 }
 body{
     height: 100vh;
+    overflow-x: hidden;
    
     @media (max-width: 1000px) {
      overflow-x: hidden;
@@ -84,8 +85,22 @@ body{
     color: #162530;
     background-color: rgba(188, 212, 229, 0.8);
 }
+@media (max-wi){
+
+}
 
 @media (max-width: 880px) {
+    body{
+        overflow-x: hidden;
+    }
+    .main-maker{
+        margin-left: 30px !important;
+        width: 25rem !important;
+        height: 17rem !important;
+    }
+    .event-content1{
+        padding-left: 0 !important;
+    }
         .heade-lin .navigation-bar {
              display: none !important;
              background-color: transparent;
@@ -123,7 +138,12 @@ body{
             transform: translateY(-8px) rotate(-45deg);
         }
         .event-content{
-            width: auto;
+            width: auto !important;
+            padding-left: 30px !important;
+        }
+        .event-content-cool{
+          font-size: large !important;
+          width: 40px !important;
         }
         .middle-content-page{
             text-align: center;
@@ -132,11 +152,17 @@ body{
         }
         .occasion-type{
             display: block !important;
-
+            margin-left: 30px !important;
         }
         .middle-get-to-know{
             display: block !important;
             font-size: 15px;
+            padding-left: 30px !important;
+        }
+        .middle-lorem{
+            margin-left: 10px !important;
+            text-align: left !important;
+            width: 30rem !important;
         }
         .mage img{
             width: auto;
@@ -181,18 +207,26 @@ body{
         .comment{
             display: block !important;
             gap: 90px !important;
-            margin-top: 50px !important;
+            margin: 50px !important;
         }
         .comment-content{
             margin-top: 50px;
+        
         }
         .comment-content-main{
             width: auto !important;
             height: 10px;
+            font-size: 10px;
+            right: 20px !important;
+            
+        }
+        .comment-content-main p{
+            font-size: 15px;
+            width: 16rem !important;
         }
         .comment-content img{
             width: auto;
-            height: 35rem !important;
+            height: 30rem !important;
         }
         
     }
