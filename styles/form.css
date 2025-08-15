@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+   background-image:  url(../image/a1a41049-b5b4-4f84-8feb-e860ae37f6ad.jpeg);
+    height: 120vh;
+}
+.overlay2{
+    background-color: #3b0606be;
+    height: 120vh;
+   
+}
+.header2{
+    font-size: 50px;
+    font-display: unset;
+    text-shadow: 
+      -1px -1px 0 blue,
+      1px -1px 0 blue,
+      -1px 1px 0 blue,
+      1px 1px 0 blue;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+.services{
+    color: pink;
+    font-size: 40px;
+    text-align: center;
+}
+.events-list{
+    display: flex;
+    list-style: none;
+    padding-top: 30px;
+    gap: 60px;
+    justify-content: center;
+}
+.Adult{
+    background-color: pink;
+    height: 70vh;
+    width: 350px;
+    align-items: center;
+    padding-top: 30px;
+    text-align: center;
+    box-shadow: darkblue;
+}
+.Adult p{
+    width: 20px;
+    font-size: 30px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: inline;
+    padding-bottom: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(233, 122, 141);
+}
+.Adult li{
+    line-height: 30px;
+    color: rgb(224, 21, 55);
+    font-weight: bolder;
+    cursor: pointer;
+    font-size: 20px;
+    padding-top: 10px;
+}
+.Adult li:hover{
+    color: black;
+    border: 1px solid black;
+    transition: ease-in-out;
+    border-radius: 20px;
+}
+
+.and{
+    margin-top: 20px;
+    text-align: center;
+    margin-left: 35rem;
+    background-color: brown;
+    width: 20rem;
+    height: 50px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    color: white;
+    font-family: cursive;
+    cursor: pointer;
+}
+.and:hover{
+    color: rgb(204, 140, 150);
+}

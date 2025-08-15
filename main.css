@@ -5,13 +5,13 @@
 }
 body{
     height: 100vh;
-
+   
     @media (max-width: 1000px) {
      overflow-x: hidden;
 }
 
 }
-.header{
+.heade{
     background-image: url(image/71f29df5-9d8c-4a50-83cb-ad9c45cdc665.jpeg);
     background-size: auto;
     background-repeat: repeat;
@@ -19,43 +19,183 @@ body{
 
 }
 
-#close{display: none; cursor: pointer;}
+#menuBtn{display: none; cursor: pointer;}
 .overlay{
      height: 90vh;
     width: var(--max-width); 
     background-color: #000000be;
 }
-.header-list{
+.heade-lin{
+    display: flex;
+    columns: white;
+}
+.navbar-toggle{
+    display: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+}
+.bar{
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color:white;
+    margin: 5px auto;
+    transition: all 0.3 ease-in-out; 
+}
+.heade-list{
     display: flex;
     justify-content: space-between;
     color: white;
     padding: 30px;
+    
 
-    .header-list-Eni{
+    .heade-list-Eni{
         color: white;
         display: flex;
         gap: 10px;
         justify-content: center;
     }
-    .header-lin ul{
+    .heade-lin ul{
         display: flex;
         gap: 30px;
 
     }
     
 }
-.navigation-bar{
+.navigation-bar {
     list-style: none;
-    color: white;
+    text-align: center;
+    display: flex;
    
 }
-
-.nav-item a{
-    color:white !important;
-    @media (max-width: 700px) {
-        display: block;
-    }
+.navigation-bar li a{
+      text-decoration: none;
+      color: white;
+      font-size: 1.3rem;
+      font-weight: 500;
+      border-radius: 15px;
+      border: 2px solid transparent;
+      transition: all 0.7s ease;
+      white-space: nowrap;
 }
+.navigation-bar li a:hover{
+    color: #162530;
+    background-color: rgba(188, 212, 229, 0.8);
+}
+
+@media (max-width: 880px) {
+        .heade-lin .navigation-bar {
+             display: none !important;
+             background-color: transparent;
+             flex-direction: column;
+             align-items: flex-start;
+             gap: 1.7rem !important;
+             position: absolute;
+             height: 90vh;
+             width: 250px;
+             top: 0;
+             right: 0;
+             padding: 5rem 1.5rem;
+             backdrop-filter: blur(5px);
+             box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+             
+             
+        }
+        .heade-lin .navigation-bar.active {
+            display: flex;
+        }
+        .navbar-toggle{
+            display: block !important;
+            z-index: 999;
+            left: 40px;
+            
+        }
+
+        .navbar-toggle.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .navbar-toggle.active .bar:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .navbar-toggle.active .bar:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+        .event-content{
+            width: auto;
+        }
+        .middle-content-page{
+            text-align: center;
+            justify-content: center;
+            display: block;
+        }
+        .occasion-type{
+            display: block !important;
+
+        }
+        .middle-get-to-know{
+            display: block !important;
+            font-size: 15px;
+        }
+        .mage img{
+            width: auto;
+            height: 25rem !important;
+        }
+        .get-to-know-about .about-us-content{
+            font-size: 13px !important;
+            width: 30rem;
+        }
+        .middle-content-second-style{
+            width: auto;
+            height: auto !important;
+            padding-left: 0 !important;
+            gap: 70px !important;
+        }
+        .middle-content-second-style form{
+            height: 10rem;
+            padding: 9px;
+            font-size: 15px;
+
+        }
+        .middle-content-second-style form input{
+            font-size: 10px;
+            width: auto;
+        }
+        .contact{
+            font-size: 15px !important;
+        }
+         .middle {
+            width: auto !important;
+        }
+        .submit{
+            width: 60px !important;
+            font-weight: bold;
+            border-radius: 10px;
+            border: 1px solid blue;
+        }
+        .couples img{
+            width: auto !important;
+            height: 30rem !important;
+        }
+        .comment{
+            display: block !important;
+            gap: 90px !important;
+            margin-top: 50px !important;
+        }
+        .comment-content{
+            margin-top: 50px;
+        }
+        .comment-content-main{
+            width: auto !important;
+            height: 10px;
+        }
+        .comment-content img{
+            width: auto;
+            height: 35rem !important;
+        }
+        
+    }
 .login{
     display: flex;
     gap: 13px;
